@@ -2,6 +2,10 @@
 
 Original, simulation-only Colab companion: 13 notebooks, 39 workbook-aligned programs and 130 preparatory/viva questions with answers.
 
+## Detailed explanations (expanded edition)
+
+All 13 notebooks now include a numbered explanation for every nonblank Python source line, covering 1000 line occurrences across the setup and 39 programs. Code and stored outputs are unchanged. Numerical dry runs follow each experiment. Read [the standalone code walkthrough](Line_by_Line_Explanations.md) or the complete [teaching notes](Teaching_Notes.md).
+
 ## How to run
 
 1. Download a notebook from the table or clone this repository.
